@@ -1,0 +1,31 @@
+# Compiled programs
+*.o
+*.out
+a.out
+
+# Vim swap/backup files
+*.swp
+*.swo
+*.swn
+
+# Executables
+hw1/vimlab
+hw2/h2
+hw3/h3.txt
+hw5/h5
+hw5/main
+hw5/test
+hw6/circle
+hw6/hw6
+hw7/h7
+hw8/h8
+hw8/pets
+hw9/h9
+hw9/pets_ll
+l7/l7
+l7/lab7
+lab1/l1
+lab2/lab2
+lab5/l5
+lab6/l6
+lab8/l8
