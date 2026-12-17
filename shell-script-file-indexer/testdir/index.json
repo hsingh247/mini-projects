@@ -1,0 +1,7 @@
+{
+  "files": [],
+  "directories": ["subdir"],
+  "special_files": ["file1.txt"],
+  "special_directories": [],
+  "outer":  "."
+}
